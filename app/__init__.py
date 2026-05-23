@@ -1,0 +1,1 @@
+"""App package for Email Scraping and Validation API."""
